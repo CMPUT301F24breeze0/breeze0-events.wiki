@@ -101,8 +101,10 @@
 ### AdminOperateActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Provide interface for admins to perform operations (e.g., removing events, users) | OverallDB, AdminDB |
-| Allow admin to browse all users and events | OverallDB, AdminDB |
+| Provide interface for admins to perform operations (e.g., removing events, users) | OverallDB, EntrantDB, OrganizerDB |
+| Remove event from OverallDB, EntrantDB, and OrganizerDB | OverallDB, EntrantDB, OrganizerDB |
+| Remove entrant profile from EntrantDB and remove entrant's ID from all related events in OverallDB | OverallDB, EntrantDB |
+| Remove organizer profile from OrganizerDB, remove organizer's events from OverallDB, and delete the organizer's events from EntrantDB | OverallDB, OrganizerDB, EntrantDB |
 
 ### AdminDB
 | Responsibilities | Collaborators |
