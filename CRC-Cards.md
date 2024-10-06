@@ -59,6 +59,7 @@
 |------------------|---------------|
 | Provide an interface for creating new events | OrganizerDB |
 | Allow organizer to input event details (e.g., date, location) | OrganizerDB |
+| Set a limit on the number of entrants who can join the waiting list | OrganizerDB |
 | Save new events to the database | OrganizerDB |
 | Generate and save corresponding QR code for the event | OrganizerDB |
 | Upload or update event poster image | OrganizerDB |
@@ -68,6 +69,9 @@
 |------------------|---------------|
 | Display the list of events created by the organizer | OrganizerDB |
 | Show the status of each event (e.g., open, closed) | OrganizerDB |
+| Allow the organizer to view the names of all entrants in the waiting list (via event's ID) | OverallDB, EntrantDB |
+| Show where each entrant joined the waiting list from | OverallDB, EntrantDB |
+| Notify all selected entrants (find event in OverallDB and related entrants in EntrantDB) | OverallDB, EntrantDB |
 | Allow the organizer to view more details about each event | Organizer |
 
 ### OrganizerProfileActivity
