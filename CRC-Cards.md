@@ -7,7 +7,7 @@
 |------------------|---------------|
 | Display a list of events that the entrant can join via the waitlist | OverallDB |
 | Allow entrant to browse events and select one to join the waitlist | OverallDB |
-| Display event details when an event is selected | EntrantEventInfoActivity, OverallDB |
+| Display event details when an event is selected | OverallDB |
 | Allow entrant to unjoin from a selected event | OverallDB |
 | Provide a button for scanning QR code to view event details and join the waitlist | QRCodeScanner, OverallDB |
 
@@ -27,13 +27,6 @@
 | Allow entrant to replace profile photo | EntrantDB |
 | Allow entrant to delete profile photo | EntrantDB |
 | Set default profile photo based on entrant's username if no photo is uploaded | EntrantDB |
-
-### EntrantEventInfoActivity
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Display detailed information about a specific event | OverallDB |
-| Provide options for joining or unjoining the event's waitlist | OverallDB |
-| Update entrant's status for the event (joined or unjoined) | OverallDB |
 
 ### EntrantDB
 | Responsibilities | Collaborators |
@@ -125,10 +118,10 @@
 ### OverallLoginPage
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Allow users to select a role (entrant, organizer, or admin) | UserInfoController |
-| Allow users to input username and password for login | UserInfoController |
+| Allow users to select a role (entrant, organizer, or admin) | EntrantDB, OrganizerDB, AdminDB |
+| Allow users to input username and password for login | EntrantDB, OrganizerDB, AdminDB |
 | Redirect users to their respective home page upon successful login | EntrantDB, OrganizerDB, AdminDB |
-| Automatically log in if the user has previously logged in on the same device | UserInfoController, LocalStorage |
+| Automatically log in if the user has previously logged in on the same device | LocalStorage |
 
 ### OverallDB
 | Responsibilities | Collaborators |
