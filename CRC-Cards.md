@@ -1,6 +1,6 @@
 # Ingredient
 
-## IngredientActivity
+## EntrantActivity
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
@@ -8,7 +8,7 @@
 | Display a button that lets the user edit this ingredient in IngredientEditActivity | IngredientEditActivity |
 | Display a button that lets the user edit this ingredient in IngredientEditActivity | Ingredient |
 
-## IngredientEditActivity
+## EntrantEditActivity
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
