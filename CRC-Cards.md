@@ -10,12 +10,14 @@
 | Display event details when an event is selected | OverallDB |
 | Allow entrant to unjoin from a selected event | OverallDB |
 | Provide a button for scanning QR code to view event details and join the waitlist | OverallDB |
+| Navigate to EntrantMyListActivity to view the entrant's selected events | EntrantMyListActivity |
 
 ### EntrantMyListActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Display the list of events that the entrant has joined | OverallDB |
 | Show the status of each event (waiting, canceled, enrolled) | OverallDB |
+| Navigate back to EntrantEventActivity to browse available events | EntrantEventActivity |
 
 ### EntrantProfileActivity
 | Responsibilities | Collaborators |
@@ -25,6 +27,7 @@
 | Show entrant's profile picture | EntrantDB |
 | Allow entrant to replace or delete profile photo | EntrantDB |
 | Set default profile photo based on entrant's username if no photo is uploaded | EntrantDB |
+| Navigate back to EntrantEventActivity or EntrantMyListActivity after profile update | EntrantEventActivity, EntrantMyListActivity |
 
 ### EntrantDB
 | Responsibilities | Collaborators |
@@ -51,6 +54,7 @@
 | Save new events to the database | OverallDB |
 | Generate and save corresponding QR code for the event | OrganizerDB |
 | Upload or update event poster image | OrganizerDB |
+| Navigate to OrganizerMyListActivity to manage created events | OrganizerMyListActivity |
 
 ### OrganizerMyListActivity
 | Responsibilities | Collaborators |
@@ -59,12 +63,14 @@
 | Show the status of each event (e.g., open, closed) | OverallDB |
 | Allow the organizer to view the names of all entrants in the waiting list (via event's ID) | OverallDB |
 | Notify all selected entrants | OverallDB |
+| Navigate back to OrganizerEventActivity to create or edit events | OrganizerEventActivity |
 
 ### OrganizerProfileActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Display the organizer's personal profile | OrganizerDB |
 | Allow the organizer to update personal profile details | OrganizerDB |
+| Navigate back to OrganizerEventActivity or OrganizerMyListActivity after profile update | OrganizerEventActivity, OrganizerMyListActivity |
 
 ### OrganizerDB
 | Responsibilities | Collaborators |
@@ -93,6 +99,7 @@
 | Remove event from OverallDB, EntrantDB, and OrganizerDB | OverallDB, EntrantDB, OrganizerDB |
 | Remove entrant profile and related event data | OverallDB, EntrantDB |
 | Remove organizer profile and related event data | OverallDB, OrganizerDB, EntrantDB |
+| Navigate to AdminProfileActivity after managing operations | AdminProfileActivity |
 
 ### AdminDB
 | Responsibilities | Collaborators |
@@ -108,6 +115,7 @@
 |------------------|---------------|
 | Allow users to select a role (entrant, organizer, or admin) and log in | OverallDB |
 | Automatically log in if the user has previously logged in on the same device | LocalStorage |
+| Redirect users to their respective home pages (EntrantEventActivity, OrganizerEventActivity, AdminProfileActivity) after login | EntrantEventActivity, OrganizerEventActivity, AdminProfileActivity |
 
 ### OverallDB
 | Responsibilities | Collaborators |
