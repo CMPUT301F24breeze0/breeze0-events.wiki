@@ -127,6 +127,7 @@
 | Allow users to select a role (entrant, organizer, or admin) | UserInfoController |
 | Allow users to input username and password for login | UserInfoController |
 | Redirect users to their respective home page upon successful login | EntrantDB, OrganizerDB, AdminDB |
+| Automatically log in if the user has previously logged in on the same device | UserInfoController, LocalStorage |
 
 ### OverallDB
 | Responsibilities | Collaborators |
