@@ -17,28 +17,59 @@
 | Validate any edits made to an ingredient's values | |
 | If the user confirms these changes, the changes should be sent to the IngredientStorageController | |
 
-## EventView
+
+## EtrantInfoEditActivity
 
 ## EventInfoController
+
+## EventView
 
 ## InfoView
 
 ## EntrantEventStatus
 
+## EntrantDB
+
 # Organizer
 
-## OrganizerActivity
+## OrganizerMainActivity
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
+
+## CreateEventActivity
+
+## EventEditActivity
+
+## MyEventInfo
+
+## OrganizerInfoActivity
+
+## OrganizerInfoEditActivity
+
+## OrganizerView
+
+## OrganizerController
+
+## OrganizerDB
 
 
 # Administrator
 
-## AdminActivity
+## AdminMainActivity
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
+
+## AdminInfoActivity
+
+## EventEditActivity
+
+## AdminInfoEditActivity
+
+## AdminView
+
+## AdminDB
 
 
 
