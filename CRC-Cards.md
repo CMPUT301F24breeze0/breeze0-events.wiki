@@ -9,6 +9,7 @@
 | Allow entrant to browse events and select one to join the waitlist | OverallDB |
 | Display event details when an event is selected | EntrantEventInfoActivity, OverallDB |
 | Allow entrant to unjoin from a selected event | OverallDB |
+| Provide a button for scanning QR code to view event details and join the waitlist | QRCodeScanner, OverallDB |
 
 ### EntrantMyListActivity
 | Responsibilities | Collaborators |
