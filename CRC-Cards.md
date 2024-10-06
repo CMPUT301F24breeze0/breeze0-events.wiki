@@ -5,21 +5,17 @@
 ### EntrantEventActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Display a list of events that the entrant can join via the waitlist | EntrantDB |
-| Allow entrant to browse events and select one to join the waitlist | EntrantDB |
-| Display event details when an event is selected | EntrantEventInfoActivity |
-| Allow entrant to unjoin from a selected event | EntrantDB |
+| Display a list of events that the entrant can join via the waitlist | OverallDB |
+| Allow entrant to browse events and select one to join the waitlist | OverallDB |
+| Display event details when an event is selected | EntrantEventInfoActivity, OverallDB |
+| Allow entrant to unjoin from a selected event | OverallDB |
 
 ### EntrantMyListActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Display the list of events that the entrant has joined | EntrantDB |
-| Show the status of each event (waiting, canceled, enrolled) | EntrantDB |
-| Allow the entrant to view more details about each selected event | Entrant |
-
-- **waiting**: The event is in the waiting stage.
-- **canceled**: The entrant was not selected or canceled the event.
-- **enrolled**: The entrant has successfully signed up for the event.
+| Display the list of events that the entrant has joined | EntrantDB, OverallDB |
+| Show the status of each event (waiting, canceled, enrolled) | OverallDB |
+| Allow the entrant to view more details about each selected event | Entrant, OverallDB |
 
 ### EntrantProfileActivity
 | Responsibilities | Collaborators |
@@ -34,21 +30,21 @@
 ### EntrantEventInfoActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Display detailed information about a specific event | EntrantDB |
-| Provide options for joining or unjoining the event's waitlist | EntrantDB |
-| Update entrant's status for the event (joined or unjoined) | EntrantDB |
+| Display detailed information about a specific event | OverallDB |
+| Provide options for joining or unjoining the event's waitlist | OverallDB |
+| Update entrant's status for the event (joined or unjoined) | OverallDB |
 
 ### EntrantDB
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Store the personal information of all entrants | Entrant |
-| Store the list of events each entrant has selected | Entrant |
+| Store the list of events each entrant has selected | OverallDB |
 
 ### Entrant
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Represent the current entrant's personal information | EntrantDB |
-| Track the events that the entrant has selected to join | EntrantDB |
+| Track the events that the entrant has selected to join | OverallDB, EntrantDB |
 
 ---
 
@@ -59,20 +55,20 @@
 |------------------|---------------|
 | Provide an interface for creating new events | OrganizerDB |
 | Allow organizer to input event details (e.g., date, location) | OrganizerDB |
-| Set a limit on the number of entrants who can join the waiting list | OrganizerDB |
-| Save new events to the database | OrganizerDB |
+| Set a limit on the number of entrants who can join the waiting list | OrganizerDB, OverallDB |
+| Save new events to the database | OrganizerDB, OverallDB |
 | Generate and save corresponding QR code for the event | OrganizerDB |
 | Upload or update event poster image | OrganizerDB |
 
 ### OrganizerMyListActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Display the list of events created by the organizer | OrganizerDB |
-| Show the status of each event (e.g., open, closed) | OrganizerDB |
+| Display the list of events created by the organizer | OrganizerDB, OverallDB |
+| Show the status of each event (e.g., open, closed) | OverallDB |
 | Allow the organizer to view the names of all entrants in the waiting list (via event's ID) | OverallDB, EntrantDB |
 | Show where each entrant joined the waiting list from | OverallDB, EntrantDB |
 | Notify all selected entrants (find event in OverallDB and related entrants in EntrantDB) | OverallDB, EntrantDB |
-| Allow the organizer to view more details about each event | Organizer |
+| Allow the organizer to view more details about each event | Organizer, OverallDB |
 
 ### OrganizerProfileActivity
 | Responsibilities | Collaborators |
@@ -84,13 +80,13 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Store the personal information of all organizers | Organizer |
-| Store the details of events created by each organizer | Organizer |
+| Store the details of events created by each organizer | OverallDB, Organizer |
 
 ### Organizer
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Represent the current organizer's personal information | OrganizerDB |
-| Track the events created by the organizer | OrganizerDB |
+| Track the events created by the organizer | OverallDB, OrganizerDB |
 
 ---
 
@@ -105,14 +101,14 @@
 ### AdminOperateActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Provide interface for admins to perform operations (e.g., removing events, users) | AdminDB |
-| Allow admin to browse all users and events | AdminDB |
+| Provide interface for admins to perform operations (e.g., removing events, users) | OverallDB, AdminDB |
+| Allow admin to browse all users and events | OverallDB, AdminDB |
 
 ### AdminDB
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Store the personal information of all admins | Admin |
-| Store admin actions and system operations performed by admins | Admin |
+| Store admin actions and system operations performed by admins | Admin, OverallDB |
 
 ### Admin
 | Responsibilities | Collaborators |
