@@ -129,5 +129,5 @@
 ### OverallDB
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Store all event information | EntrantDB, OrganizerDB |
-| Use IDs to link event data with corresponding entrants and organizers | EntrantDB, OrganizerDB |
+| Store all event information (IDs of related entrants and organizers) | EntrantDB, OrganizerDB |
+| Use IDs to link event data with corresponding entrants and organizers (does not store profile information) | EntrantDB, OrganizerDB |
