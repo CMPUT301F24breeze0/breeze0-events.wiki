@@ -11,6 +11,7 @@
 | Allow entrant to unjoin from a selected event | OverallDB |
 | Provide a button for scanning QR code to view event details and join the waitlist | OverallDB |
 | Navigate to EntrantMyListActivity to view the entrant's selected events | EntrantMyListActivity |
+| Navigate to EntrantProfileActivity to view or update profile information | EntrantProfileActivity |
 
 ### EntrantMyListActivity
 | Responsibilities | Collaborators |
@@ -18,6 +19,7 @@
 | Display the list of events that the entrant has joined | OverallDB |
 | Show the status of each event (waiting, canceled, enrolled) | OverallDB |
 | Navigate back to EntrantEventActivity to browse available events | EntrantEventActivity |
+| Navigate to EntrantProfileActivity to view or update profile information | EntrantProfileActivity |
 
 ### EntrantProfileActivity
 | Responsibilities | Collaborators |
@@ -55,6 +57,7 @@
 | Generate and save corresponding QR code for the event | OrganizerDB |
 | Upload or update event poster image | OrganizerDB |
 | Navigate to OrganizerMyListActivity to manage created events | OrganizerMyListActivity |
+| Navigate to OrganizerProfileActivity to view or update profile information | OrganizerProfileActivity |
 
 ### OrganizerMyListActivity
 | Responsibilities | Collaborators |
@@ -64,6 +67,7 @@
 | Allow the organizer to view the names of all entrants in the waiting list (via event's ID) | OverallDB |
 | Notify all selected entrants | OverallDB |
 | Navigate back to OrganizerEventActivity to create or edit events | OrganizerEventActivity |
+| Navigate to OrganizerProfileActivity to view or update profile information | OrganizerProfileActivity |
 
 ### OrganizerProfileActivity
 | Responsibilities | Collaborators |
