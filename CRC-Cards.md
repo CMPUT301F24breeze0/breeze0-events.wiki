@@ -1,4 +1,4 @@
-# CRC Model for Event Lottery System (with Function Breakdown)
+# CRC Model for Event Lottery System
 
 ## Entrant
 
@@ -14,15 +14,22 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Display the list of events that the entrant has joined | EntrantDB |
-| Show the status of the entrant's participation in each event (e.g., selected, pending) | EntrantDB |
-| Allow entrant to view more details about each selected event | Entrant |
+| Show the status of each event (waiting, canceled, enrolled) | EntrantDB |
+| Allow the entrant to view more details about each selected event | Entrant |
+
+- **waiting**: The event is in the waiting stage.
+- **canceled**: The entrant was not selected or canceled the event.
+- **enrolled**: The entrant has successfully signed up for the event.
 
 ### EntrantProfileActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Display entrant's personal information (name, email, etc.) | EntrantDB |
 | Allow entrant to update personal information through a profile editing interface | EntrantInfoEditActivity |
-| Show the entrant's profile picture | EntrantDB |
+| Show entrant's profile picture | EntrantDB |
+| Allow entrant to replace profile photo | EntrantDB |
+| Allow entrant to delete profile photo | EntrantDB |
+| Set default profile photo based on entrant's username if no photo is uploaded | EntrantDB |
 
 ### EntrantEventInfoActivity
 | Responsibilities | Collaborators |
@@ -53,6 +60,8 @@
 | Provide an interface for creating new events | OrganizerDB |
 | Allow organizer to input event details (e.g., date, location) | OrganizerDB |
 | Save new events to the database | OrganizerDB |
+| Generate and save corresponding QR code for the event | OrganizerDB |
+| Upload or update event poster image | OrganizerDB |
 
 ### OrganizerMyListActivity
 | Responsibilities | Collaborators |
