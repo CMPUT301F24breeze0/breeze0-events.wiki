@@ -1,4 +1,4 @@
-# Ingredient
+# Entrant
 
 ## EntrantActivity
 
@@ -16,6 +16,21 @@
 | Allow editing or deletion of the values displayed | Ingredient |
 | Validate any edits made to an ingredient's values | |
 | If the user confirms these changes, the changes should be sent to the IngredientStorageController | |
+
+# Organizer
+
+## OrganizerActivity
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+
+
+# Administrator
+
+## AdminActivity
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
 
 
 
