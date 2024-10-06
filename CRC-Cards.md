@@ -1,6 +1,6 @@
 # Entrant
 
-## EntrantActivity
+## EventMainActivity
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
@@ -8,7 +8,7 @@
 | Display a button that lets the user edit this ingredient in IngredientEditActivity | IngredientEditActivity |
 | Display a button that lets the user edit this ingredient in IngredientEditActivity | Ingredient |
 
-## EntrantEditActivity
+## EntrantInfoActivity
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
@@ -16,6 +16,14 @@
 | Allow editing or deletion of the values displayed | Ingredient |
 | Validate any edits made to an ingredient's values | |
 | If the user confirms these changes, the changes should be sent to the IngredientStorageController | |
+
+## EventView
+
+## EventInfoController
+
+## InfoView
+
+## EntrantEventStatus
 
 # Organizer
 
