@@ -1,1 +1,0 @@
-Hi this is Story Board Screen Descriptions
