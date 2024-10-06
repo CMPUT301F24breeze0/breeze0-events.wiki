@@ -1,37 +1,47 @@
-# CRC Model for Event Lottery System
+# CRC Model for Event Lottery System (with Function Breakdown)
 
 ## Entrant
 
 ### EntrantEventActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Display events that entrant can join via the waitlist | EntrantDB |
-| Allow entrant to join or unjoin event waitlist | EntrantEventInfoActivity, EventView |
+| Display a list of events that the entrant can join via the waitlist | EntrantDB |
+| Allow entrant to browse events and select one to join the waitlist | EntrantDB |
+| Display event details when an event is selected | EntrantEventInfoActivity |
+| Allow entrant to unjoin from a selected event | EntrantDB |
 
 ### EntrantMyListActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Show the list of events selected by the entrant and their status | EntrantDB, Entrant |
+| Display the list of events that the entrant has joined | EntrantDB |
+| Show the status of the entrant's participation in each event (e.g., selected, pending) | EntrantDB |
+| Allow entrant to view more details about each selected event | Entrant |
 
 ### EntrantProfileActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Display entrant's profile information | EntrantDB, EntrantInfoEditActivity |
+| Display entrant's personal information (name, email, etc.) | EntrantDB |
+| Allow entrant to update personal information through a profile editing interface | EntrantInfoEditActivity |
+| Show the entrant's profile picture | EntrantDB |
 
 ### EntrantEventInfoActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Display detailed information for a selected event | EntrantEventActivity, EntrantDB |
+| Display detailed information about a specific event | EntrantDB |
+| Provide options for joining or unjoining the event's waitlist | EntrantDB |
+| Update entrant's status for the event (joined or unjoined) | EntrantDB |
 
 ### EntrantDB
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Store all entrants' profile information and the events they have selected | Entrant |
+| Store the personal information of all entrants | Entrant |
+| Store the list of events each entrant has selected | Entrant |
 
 ### Entrant
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Represent current entrant's profile and the events they selected | EntrantDB |
+| Represent the current entrant's personal information | EntrantDB |
+| Track the events that the entrant has selected to join | EntrantDB |
 
 ---
 
@@ -40,27 +50,34 @@
 ### OrganizerEventActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Allow organizer to create new events | OrganizerDB, EventView |
+| Provide an interface for creating new events | OrganizerDB |
+| Allow organizer to input event details (e.g., date, location) | OrganizerDB |
+| Save new events to the database | OrganizerDB |
 
 ### OrganizerMyListActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Show the list of events created by the organizer | OrganizerDB, Organizer |
+| Display the list of events created by the organizer | OrganizerDB |
+| Show the status of each event (e.g., open, closed) | OrganizerDB |
+| Allow the organizer to view more details about each event | Organizer |
 
 ### OrganizerProfileActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Display organizer's profile information | OrganizerDB, OrganizerInfoEditActivity |
+| Display the organizer's personal profile (name, contact information, etc.) | OrganizerDB |
+| Allow the organizer to update personal profile details | OrganizerInfoEditActivity |
 
 ### OrganizerDB
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Store all organizers' profile information and the events they have created | Organizer |
+| Store the personal information of all organizers | Organizer |
+| Store the details of events created by each organizer | Organizer |
 
 ### Organizer
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Represent current organizer's profile and the events they created | OrganizerDB |
+| Represent the current organizer's personal information | OrganizerDB |
+| Track the events created by the organizer | OrganizerDB |
 
 ---
 
@@ -70,21 +87,24 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Display admin's profile information | AdminDB |
+| Allow admin to update their profile details | AdminDB |
 
 ### AdminOperateActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Provide interface for admin operations, such as removing events or users | AdminDB |
+| Provide interface for admins to perform operations (e.g., removing events, users) | AdminDB |
+| Allow admin to browse all users and events | AdminDB |
 
 ### AdminDB
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Store all admin profile information | Admin |
+| Store the personal information of all admins | Admin |
+| Store admin actions and system operations performed by admins | Admin |
 
 ### Admin
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Represent current admin's profile information | AdminDB |
+| Represent the current admin's personal information | AdminDB |
 
 ---
 
@@ -93,9 +113,12 @@
 ### OverallLoginPage
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Allow users to select identity (entrant, organizer, admin) and log in | UserInfoController, EntrantDB, OrganizerDB, AdminDB |
+| Allow users to select a role (entrant, organizer, or admin) | UserInfoController |
+| Allow users to input username and password for login | UserInfoController |
+| Redirect users to their respective home page upon successful login | EntrantDB, OrganizerDB, AdminDB |
 
 ### OverallDB
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Store all event information, with links to organizer and entrant IDs | EntrantDB, OrganizerDB |
+| Store all event information | EntrantDB, OrganizerDB |
+| Use IDs to link event data with corresponding entrants and organizers | EntrantDB, OrganizerDB |
