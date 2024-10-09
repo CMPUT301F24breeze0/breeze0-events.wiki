@@ -1,12 +1,8 @@
-CCID: yuhui15 GitHub username: yuhui15
-
-CCID: yg17 Github username: WilliamGuo2002
-
-CCID: shengku2 Github username: anyname-ui
-
-CCID:jiafeng3 Github username: stanqiu111
-
-CCID:qjia2 Github username: Ericjqy
-
-CCID:zq6 Github username: zq6UA
-
+| CCID       | GitHub Username   |
+|------------|-------------------|
+| yuhui15    | yuhui15           |
+| yg17       | WilliamGuo2002    |
+| shengku2   | anyname-ui        |
+| jiafeng3   | stanqiu111        |
+| qjia2      | Ericjqy           |
+| zq6        | zq6UA             |
