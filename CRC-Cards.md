@@ -12,7 +12,6 @@
 | Provide a button for scanning QR code to view event details and join the waitlist | OverallStorageController |
 | Navigate to EntrantMyListActivity to view the entrant's selected events | EntrantMyListActivity |
 | Navigate to EntrantProfileActivity to view or update profile information | EntrantProfileActivity |
-| Retrieve data from OverallStorageController | OverallStorageController |
 
 ### EntrantMyListActivity
 | Responsibilities | Collaborators |
@@ -22,7 +21,6 @@
 | Navigate back to EntrantEventActivity to browse available events | EntrantEventActivity |
 | Navigate to EntrantProfileActivity to view or update profile information | EntrantProfileActivity |
 | Block messages from specific organizers | OverallStorageController |
-| Retrieve data from OverallStorageController | OverallStorageController |
 
 ### EntrantProfileActivity
 | Responsibilities | Collaborators |
@@ -33,7 +31,6 @@
 | Allow entrant to replace or delete profile photo | OverallStorageController |
 | Set default profile photo based on entrant's username if no photo is uploaded | OverallStorageController |
 | Navigate back to EntrantEventActivity or EntrantMyListActivity after profile update | EntrantEventActivity, EntrantMyListActivity |
-| Retrieve data from OverallStorageController | OverallStorageController |
 
 ### Entrant
 | Responsibilities | Collaborators |
@@ -66,7 +63,6 @@
 | Notify all selected entrants | OverallStorageController |
 | Navigate back to OrganizerEventActivity to create or edit events | OrganizerEventActivity |
 | Navigate to OrganizerProfileActivity to view or update profile information | OrganizerProfileActivity |
-| Retrieve data from OverallStorageController | OverallStorageController |
 
 ### OrganizerProfileActivity
 | Responsibilities | Collaborators |
@@ -74,7 +70,6 @@
 | Display the organizer's personal profile | OverallStorageController |
 | Allow the organizer to update personal profile details | OverallStorageController |
 | Navigate back to OrganizerEventActivity or OrganizerMyListActivity after profile update | OrganizerEventActivity, OrganizerMyListActivity |
-| Retrieve data from OverallStorageController | OverallStorageController |
 
 ### Organizer
 | Responsibilities | Collaborators |
@@ -98,7 +93,6 @@
 | Remove entrant profile and related event data | OverallStorageController |
 | Remove organizer profile and related event data | OverallStorageController |
 | Navigate to AdminProfileActivity after managing operations | AdminProfileActivity |
-| Retrieve data from OverallStorageController | OverallStorageController |
 
 ---
 
@@ -110,7 +104,6 @@
 | Allow users to select a role (entrant, organizer, or admin) and log in | OverallStorageController |
 | Automatically log in if the user has previously logged in on the same device | LocalStorage |
 | Redirect users to their respective home pages (EntrantEventActivity, OrganizerEventActivity, AdminProfileActivity) after login | EntrantEventActivity, OrganizerEventActivity, AdminProfileActivity |
-| Retrieve data from OverallStorageController | OverallStorageController |
 
 ### OverallStorageController
 | Responsibilities | Collaborators |
