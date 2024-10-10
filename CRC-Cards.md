@@ -38,6 +38,12 @@
 | Represent the current entrant's personal information | OverallStorageController |
 | Track the events that the entrant has selected to join | OverallStorageController |
 
+### EntrantDB
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Store the personal information of all entrants | OverallStorageController |
+| Store the list of events each entrant has selected | OverallStorageController |
+
 ---
 
 ## Organizer
@@ -77,6 +83,12 @@
 | Represent the current organizer's personal information | OverallStorageController |
 | Track the events created by the organizer | OverallStorageController |
 
+### OrganizerDB
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Store the personal information of all organizers | OverallStorageController |
+| Store the details of events created by each organizer | OverallStorageController |
+
 ---
 
 ## Admin
@@ -94,6 +106,11 @@
 | Remove organizer profile and related event data | OverallStorageController |
 | Navigate to AdminProfileActivity after managing operations | AdminProfileActivity |
 
+### AdminDB
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Store the personal information of all admins | OverallStorageController |
+
 ---
 
 ## Overall
@@ -104,6 +121,12 @@
 | Allow users to select a role (entrant, organizer, or admin) and log in | OverallStorageController |
 | Automatically log in if the user has previously logged in on the same device | LocalStorage |
 | Redirect users to their respective home pages (EntrantEventActivity, OrganizerEventActivity, AdminProfileActivity) after login | EntrantEventActivity, OrganizerEventActivity, AdminProfileActivity |
+
+### OverallDB
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Store all event information (IDs of related entrants and organizers) | OverallStorageController |
+| Use IDs to link event data with corresponding entrants and organizers | OverallStorageController |
 
 ### OverallStorageController
 | Responsibilities | Collaborators |
