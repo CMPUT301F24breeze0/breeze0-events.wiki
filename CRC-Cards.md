@@ -21,6 +21,7 @@
 | Show the status of each event (waiting, canceled, enrolled) | OverallStorageController |
 | Navigate back to EntrantEventActivity to browse available events | EntrantEventActivity |
 | Navigate to EntrantProfileActivity to view or update profile information | EntrantProfileActivity |
+| Block messages from specific organizers | OverallStorageController |
 | Retrieve data from OverallStorageController | OverallStorageController |
 
 ### EntrantProfileActivity
