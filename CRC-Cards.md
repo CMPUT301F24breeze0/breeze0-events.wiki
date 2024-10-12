@@ -51,22 +51,22 @@
 ### OrganizerEventActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Provide an interface for creating new events | OverallStorageController,Event |
-| Allow organizer to input event details (e.g., date, location) | OverallStorageController,Event |
-| Set a limit on the number of entrants who can join the waiting list | OverallStorageController,Event |
-| Save new events to the database | OverallStorageController,Event |
-| Generate and save corresponding QR code for the event | OverallStorageController,Event |
-| Upload or update event poster image | OverallStorageController,Event |
+| Provide an interface for creating new events |  |
+| Allow organizer to input event details (e.g., date, location) |  |
+| Set a limit on the number of entrants who can join the waiting list |  |
+| Save new events to the database | OverallStorageController,Organizer |
+| Generate and save corresponding QR code for the event | OverallStorageController,Organizer |
+| Upload or update event poster image | OverallStorageController,Organizer |
 | Navigate to OrganizerMyListActivity to manage created events | OrganizerMyListActivity |
 | Navigate to OrganizerProfileActivity to view or update profile information | OrganizerProfileActivity |
 
 ### OrganizerMyListActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Display the list of events created by the organizer | OverallStorageController,EventList |
-| Show the status of each event (e.g., open, closed) | OverallStorageController,Event |
-| Allow the organizer to view the names of all entrants in the waiting list (via event's ID) | OverallStorageController,Event |
-| Notify all selected entrants | OverallStorageController |
+| Display the list of events created by the organizer | OverallStorageController,Organizer |
+| Show the status of each event (e.g., open, closed) | OverallStorageController,Organizer |
+| Allow the organizer to view the names of all entrants in the waiting list (via event's ID) | OverallStorageController,Organizer |
+| Notify all selected entrants | OverallStorageController,Organizer,Entrant |
 | Navigate back to OrganizerEventActivity to create or edit events | OrganizerEventActivity |
 | Navigate to OrganizerProfileActivity to view or update profile information | OrganizerProfileActivity |
 
