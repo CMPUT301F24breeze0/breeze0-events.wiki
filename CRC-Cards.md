@@ -7,8 +7,8 @@
 |------------------|---------------|
 | Display a list of events that the entrant can join via the waitlist | OverallStorageController |
 | Allow entrant to browse events and select one to join the waitlist | OverallStorageController |
-| Display event details when an event is selected | Event |
-| Allow entrant to unjoin from a selected event | OverallStorageController, Event |
+| Display event details when an event is selected | EventList |
+| Allow entrant to unjoin from a selected event | OverallStorageController, EventList |
 | Provide a button for scanning QR code to view event details and join the waitlist | OverallStorageController |
 | Navigate to EntrantMyListActivity to view the entrant's selected events | EntrantMyListActivity |
 | Navigate to EntrantProfileActivity to view or update profile information | EntrantProfileActivity |
@@ -17,7 +17,7 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Display the list of events that the entrant has joined | OverallStorageController |
-| Show the status of each event (waiting, canceled, enrolled) | OverallStorageController, Event |
+| Show the status of each event (waiting, canceled, enrolled) | OverallStorageController, EventList |
 | Navigate back to EntrantEventActivity to browse available events | EntrantEventActivity |
 | Navigate to EntrantProfileActivity to view or update profile information | EntrantProfileActivity |
 | Block messages from specific organizers | OverallStorageController, Organizer |
@@ -25,11 +25,11 @@
 ### EntrantProfileActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Display entrant's personal information (name, email, etc.) | OverallStorageController |
-| Allow entrant to update personal information | OverallStorageController |
-| Show entrant's profile picture | OverallStorageController |
-| Allow entrant to replace or delete profile photo | OverallStorageController |
-| Set default profile photo based on entrant's username if no photo is uploaded | OverallStorageController |
+| Display entrant's personal information (name, email, etc.) | OverallStorageController,Entrant |
+| Allow entrant to update personal information | OverallStorageController,Entrant |
+| Show entrant's profile picture | OverallStorageController,Entrant |
+| Allow entrant to replace or delete profile photo | OverallStorageController,Entrant |
+| Set default profile photo based on entrant's username if no photo is uploaded | OverallStorageController,Entrant |
 | Navigate back to EntrantEventActivity or EntrantMyListActivity after profile update | EntrantEventActivity, EntrantMyListActivity |
 
 ### Entrant
@@ -51,21 +51,21 @@
 ### OrganizerEventActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Provide an interface for creating new events | OverallStorageController |
-| Allow organizer to input event details (e.g., date, location) | OverallStorageController |
-| Set a limit on the number of entrants who can join the waiting list | OverallStorageController |
-| Save new events to the database | OverallStorageController |
-| Generate and save corresponding QR code for the event | OverallStorageController |
-| Upload or update event poster image | OverallStorageController |
+| Provide an interface for creating new events | OverallStorageController,Event |
+| Allow organizer to input event details (e.g., date, location) | OverallStorageController,Event |
+| Set a limit on the number of entrants who can join the waiting list | OverallStorageController,Event |
+| Save new events to the database | OverallStorageController,Event |
+| Generate and save corresponding QR code for the event | OverallStorageController,Event |
+| Upload or update event poster image | OverallStorageController,Event |
 | Navigate to OrganizerMyListActivity to manage created events | OrganizerMyListActivity |
 | Navigate to OrganizerProfileActivity to view or update profile information | OrganizerProfileActivity |
 
 ### OrganizerMyListActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Display the list of events created by the organizer | OverallStorageController |
-| Show the status of each event (e.g., open, closed) | OverallStorageController |
-| Allow the organizer to view the names of all entrants in the waiting list (via event's ID) | OverallStorageController |
+| Display the list of events created by the organizer | OverallStorageController,EventList |
+| Show the status of each event (e.g., open, closed) | OverallStorageController,Event |
+| Allow the organizer to view the names of all entrants in the waiting list (via event's ID) | OverallStorageController,Event |
 | Notify all selected entrants | OverallStorageController |
 | Navigate back to OrganizerEventActivity to create or edit events | OrganizerEventActivity |
 | Navigate to OrganizerProfileActivity to view or update profile information | OrganizerProfileActivity |
@@ -73,8 +73,8 @@
 ### OrganizerProfileActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Display the organizer's personal profile | OverallStorageController |
-| Allow the organizer to update personal profile details | OverallStorageController |
+| Display the organizer's personal profile | OverallStorageController,Organizer |
+| Allow the organizer to update personal profile details | OverallStorageController,Organizer |
 | Navigate back to OrganizerEventActivity or OrganizerMyListActivity after profile update | OrganizerEventActivity, OrganizerMyListActivity |
 
 ### Organizer
@@ -111,6 +111,11 @@
 |------------------|---------------|
 | Store the personal information of all admins | OverallStorageController |
 
+### Admin
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Represent the current admin's personal information | OverallStorageController |
+
 ---
 
 ## Overall
@@ -120,7 +125,7 @@
 |------------------|---------------|
 | Allow users to select a role (entrant, organizer, or admin) and log in | OverallStorageController |
 | Automatically log in if the user has previously logged in on the same device | LocalStorage |
-| Redirect users to their respective home pages (EntrantEventActivity, OrganizerEventActivity, AdminProfileActivity) after login | EntrantEventActivity, OrganizerEventActivity, AdminProfileActivity |
+| Redirect users to their respective home pages (EntrantEventActivity, OrganizerEventActivity, AdminProfileActivity) after login | EntrantEventActivity, OrganizerEventActivity, AdminOperateActivity |
 
 ### OverallDB
 | Responsibilities | Collaborators |
