@@ -1,1 +1,5 @@
-Hi, this is Interface Mockups
+![image](https://github.com/user-attachments/assets/6a40d5c6-44f4-41ad-941c-86de168ee6ed)
+
+![image](https://github.com/user-attachments/assets/3bb018db-cd37-4229-884c-c0e6d3407fd5)
+
+![image](https://github.com/user-attachments/assets/f12c91bf-0d9a-4c3d-9b5a-7f85feeb456c)
