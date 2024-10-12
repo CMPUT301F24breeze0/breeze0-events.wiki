@@ -7,7 +7,7 @@
 |------------------|---------------|
 | Display a list of events that the entrant can join via the waitlist | OverallStorageController |
 | Allow entrant to browse events and select one to join the waitlist | OverallStorageController |
-| Display event details when an event is selected | OverallStorageController |
+| Display event details when an event is selected | Event |
 | Allow entrant to unjoin from a selected event | OverallStorageController |
 | Provide a button for scanning QR code to view event details and join the waitlist | OverallStorageController |
 | Navigate to EntrantMyListActivity to view the entrant's selected events | EntrantMyListActivity |
