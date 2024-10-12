@@ -97,6 +97,7 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Display admin's profile information | OverallStorageController |
+| Navigate to another page for managing operations | AdminOperateActivity |
 
 ### AdminOperateActivity
 | Responsibilities | Collaborators |
@@ -125,7 +126,7 @@
 |------------------|---------------|
 | Allow users to select a role (entrant, organizer, or admin) and log in | OverallStorageController |
 | Automatically log in if the user has previously logged in on the same device | LocalStorage |
-| Redirect users to their respective home pages (EntrantEventActivity, OrganizerEventActivity, AdminProfileActivity) after login | EntrantEventActivity, OrganizerEventActivity, AdminOperateActivity |
+| Redirect users to their respective home pages (EntrantEventActivity, OrganizerEventActivity, AdminOperateActivity) after login | EntrantEventActivity, OrganizerEventActivity, AdminOperateActivity |
 
 ### OverallDB
 | Responsibilities | Collaborators |
