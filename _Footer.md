@@ -1,1 +1,6 @@
-![](https://www.figma.com/design/EqiDhyA6zs4Fp2QoR3yauZ/Story-Board-Screen-Descriptions?node-id=0-1&node-type=canvas&t=GmPOga6PruTJ8oiq-0)
+![image](https://github.com/user-attachments/assets/6a40d5c6-44f4-41ad-941c-86de168ee6ed)
+
+![image](https://github.com/user-attachments/assets/3bb018db-cd37-4229-884c-c0e6d3407fd5)
+
+![image](https://github.com/user-attachments/assets/f12c91bf-0d9a-4c3d-9b5a-7f85feeb456c)
+
