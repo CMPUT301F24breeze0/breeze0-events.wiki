@@ -7,8 +7,8 @@
 |------------------|---------------|
 | Display a list of events that the entrant can join via the waitlist | OverallStorageController |
 | Allow entrant to browse events and select one to join the waitlist | OverallStorageController |
-| Display event details when an event is selected | EventList |
-| Allow entrant to unjoin from a selected event | OverallStorageController, EventList |
+| Display event details when an event is selected | Entrant |
+| Allow entrant to unjoin from a selected event | OverallStorageController, Entrant |
 | Provide a button for scanning QR code to view event details and join the waitlist | OverallStorageController |
 | Navigate to EntrantMyListActivity to view the entrant's selected events | EntrantMyListActivity |
 | Navigate to EntrantProfileActivity to view or update profile information | EntrantProfileActivity |
@@ -17,7 +17,7 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Display the list of events that the entrant has joined | OverallStorageController |
-| Show the status of each event (waiting, canceled, enrolled) | OverallStorageController, EventList |
+| Show the status of each event (waiting, canceled, enrolled) | OverallStorageController, Entrant |
 | Navigate back to EntrantEventActivity to browse available events | EntrantEventActivity |
 | Navigate to EntrantProfileActivity to view or update profile information | EntrantProfileActivity |
 | Block messages from specific organizers | OverallStorageController, Organizer |
