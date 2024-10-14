@@ -70,7 +70,7 @@
 | Display the list of events created by the organizer | OverallStorageController, Organizer |
 | Show the status of each event (e.g., open, closed) | OverallStorageController, Organizer |
 | Allow the organizer to view the names of all entrants in the waiting list (via event's ID) | OverallStorageController, Organizer |
-| Notify chosen, canceled, and selected entrants to sign up for events | OverallStorageController, Organizer, Entrant |
+| Send the notification to chosen, cancelled, selected entrants or waiting entrants  | OverallStorageController, Organizer, Entrant |
 | Sample a specified number of entrants to sign up | OverallStorageController, Entrant |
 | View the list of cancelled or chosen entrants | OverallStorageController, Entrant |
 | View the final list of selected entrants | OverallStorageController, Entrant |
