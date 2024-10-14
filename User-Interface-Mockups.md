@@ -1,3 +1,6 @@
+Story Board Screen Descriptions
+![image](https://github.com/stanqiu111/images/blob/main/admin.png)
+
 ![image](https://github.com/user-attachments/assets/6a40d5c6-44f4-41ad-941c-86de168ee6ed)
 
 ![image](https://github.com/user-attachments/assets/3bb018db-cd37-4229-884c-c0e6d3407fd5)
