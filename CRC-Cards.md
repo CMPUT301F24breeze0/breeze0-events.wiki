@@ -72,7 +72,7 @@
 | Allow the organizer to view the names of all entrants in the waiting list (via event's ID) | OverallStorageController, Organizer |
 | Notify chosen, canceled, and selected entrants to sign up for events | OverallStorageController, Organizer, Entrant |
 | Sample a specified number of entrants to sign up | OverallStorageController, Entrant |
-| View the list of canceled entrants | OverallStorageController, Entrant |
+| View the list of cancelled or chosen entrants | OverallStorageController, Entrant |
 | View the final list of selected entrants | OverallStorageController, Entrant |
 | Navigate back to OrganizerEventActivity to create or edit events | OrganizerEventActivity |
 | Navigate to OrganizerProfileActivity to view or update profile information | OrganizerProfileActivity |
