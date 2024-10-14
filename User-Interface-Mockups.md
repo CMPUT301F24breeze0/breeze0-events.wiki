@@ -10,6 +10,6 @@
 ## **Story Board Use Case Flows**
 ![image](https://github.com/user-attachments/assets/0a7a1a5b-7a70-427b-97e4-addbfbc503e2)
 
-![image](https://github.com/user-attachments/assets/3bb018db-cd37-4229-884c-c0e6d3407fd5)
+![image](https://github.com/user-attachments/assets/139b79d7-85cc-4bf9-94ca-1544053fc1c0)
 
 ![image](https://github.com/user-attachments/assets/f12c91bf-0d9a-4c3d-9b5a-7f85feeb456c)
