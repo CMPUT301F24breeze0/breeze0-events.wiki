@@ -60,10 +60,6 @@
 | Save new events to the database | OverallStorageController, Organizer |
 | Generate and save corresponding QR code for the event | OverallStorageController, Organizer |
 | Upload or update event poster image | OverallStorageController, Organizer |
-| Send a notification to chosen, canceled, and selected entrants to sign up for events | OverallStorageController, Entrant |
-| Sample a specified number of entrants to sign up | OverallStorageController, Entrant |
-| View the list of canceled entrants | OverallStorageController, Entrant |
-| View the final list of selected entrants | OverallStorageController, Entrant |
 | Navigate to OrganizerMyListActivity to manage created events | OrganizerMyListActivity |
 | Navigate to OrganizerProfileActivity to view or update profile information | OrganizerProfileActivity |
 | Navigate to OrganizerFacilityActivity to manage and view facilities | OrganizerFacilityActivity |
@@ -74,7 +70,10 @@
 | Display the list of events created by the organizer | OverallStorageController, Organizer |
 | Show the status of each event (e.g., open, closed) | OverallStorageController, Organizer |
 | Allow the organizer to view the names of all entrants in the waiting list (via event's ID) | OverallStorageController, Organizer |
-| Notify all selected entrants | OverallStorageController, Organizer, Entrant |
+| Notify chosen, canceled, and selected entrants to sign up for events | OverallStorageController, Organizer, Entrant |
+| Sample a specified number of entrants to sign up | OverallStorageController, Entrant |
+| View the list of canceled entrants | OverallStorageController, Entrant |
+| View the final list of selected entrants | OverallStorageController, Entrant |
 | Navigate back to OrganizerEventActivity to create or edit events | OrganizerEventActivity |
 | Navigate to OrganizerProfileActivity to view or update profile information | OrganizerProfileActivity |
 | Navigate to OrganizerFacilityActivity to manage and view facilities | OrganizerFacilityActivity |
