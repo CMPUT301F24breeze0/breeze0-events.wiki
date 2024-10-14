@@ -10,6 +10,9 @@
 | Display event details when an event is selected | Entrant |
 | Allow entrant to unjoin from a selected event | OverallStorageController, Entrant |
 | Provide a button for scanning QR code to view event details and join the waitlist | OverallStorageController |
+| Display notification from organizer on whether the entrant was selected | Organizer |
+| Allow entrant to accept or decline an event if selected | Organizer, OverallStorageController |
+| Allow entrant to reapply for the lottery if not selected | Organizer, OverallStorageController |
 | Navigate to EntrantMyListActivity to view the entrant's selected events | EntrantMyListActivity |
 | Navigate to EntrantProfileActivity to view or update profile information | EntrantProfileActivity |
 
