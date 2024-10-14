@@ -60,6 +60,10 @@
 | Save new events to the database | OverallStorageController, Organizer |
 | Generate and save corresponding QR code for the event | OverallStorageController, Organizer |
 | Upload or update event poster image | OverallStorageController, Organizer |
+| Send a notification to chosen, canceled, and selected entrants to sign up for events | OverallStorageController, Entrant |
+| Sample a specified number of entrants to sign up | OverallStorageController, Entrant |
+| View the list of canceled entrants | OverallStorageController, Entrant |
+| View the final list of selected entrants | OverallStorageController, Entrant |
 | Navigate to OrganizerMyListActivity to manage created events | OrganizerMyListActivity |
 | Navigate to OrganizerProfileActivity to view or update profile information | OrganizerProfileActivity |
 | Navigate to OrganizerFacilityActivity to manage and view facilities | OrganizerFacilityActivity |
@@ -125,7 +129,7 @@
 | Remove event from OverallStorageController | OverallStorageController |
 | Remove entrant profile and related event data | OverallStorageController |
 | Remove organizer profile and related event data | OverallStorageController |
-| Remove facilities that violate app policy | OverallStorageController |
+| Remove facilities that violate app policy | OverallStorageController, FacilityDB |
 | Navigate to AdminProfileActivity after managing operations | AdminProfileActivity |
 
 ### AdminDB
