@@ -128,7 +128,9 @@
 | Remove event from OverallStorageController | OverallStorageController |
 | Remove entrant profile and related event data | OverallStorageController |
 | Remove organizer profile and related event data | OverallStorageController |
-| Remove facilities that violate app policy | OverallStorageController, FacilityDB |
+| Remove hashed QR code data | OverallStorageController |
+| Remove images | OverallStorageController |
+| Remove facilities that violate app policy | OverallStorageController |
 | Navigate to AdminProfileActivity after managing operations | AdminProfileActivity |
 
 ### AdminDB
