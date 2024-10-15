@@ -9,6 +9,6 @@
 | Zilin Qiu        | zq6       | zq6UA                |
 
 ## Project Part 2 Deliverables
-[Product Backlog](https://github.com/orgs/CMPUT301F24breeze0/projects/1)
-[User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F24breeze0/breeze0-project/wiki/User-Interface-Mockups)
-[Object-Oriented Analysis](https://github.com/CMPUT301F24breeze0/breeze0-project/wiki/CRC-Cards)
+* [Product Backlog](https://github.com/orgs/CMPUT301F24breeze0/projects/1)
+* [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F24breeze0/breeze0-project/wiki/User-Interface-Mockups)
+* [Object-Oriented Analysis](https://github.com/CMPUT301F24breeze0/breeze0-project/wiki/CRC-Cards)
