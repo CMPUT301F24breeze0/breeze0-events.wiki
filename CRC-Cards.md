@@ -64,7 +64,7 @@
 | Navigate to OrganizerProfileActivity to view or update profile information | OrganizerProfileActivity |
 | Navigate to OrganizerFacilityActivity to manage and view facilities | OrganizerFacilityActivity |
 
-### OrganizerMyListActivity
+### OrganizerMylistActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Display the list of events created by the organizer | OverallStorageController, Organizer |
