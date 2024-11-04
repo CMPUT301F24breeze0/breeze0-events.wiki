@@ -1,0 +1,1 @@
+Document our object-oriented design using UML class diagrams, including details on key attributes and methods. Add notes as appropriate to clarify. The diagrams will likely evolve.
