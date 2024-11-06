@@ -14,4 +14,4 @@
 * [Object-Oriented Analysis](https://github.com/CMPUT301F24breeze0/breeze0-project/wiki/CRC-Cards)
 
 ## Project Part 3 Deliverables
-* [Meeting Records]https://github.com/CMPUT301F24breeze0/breeze0-events/wiki/Meeting-Record
+* [Meeting Records](https://github.com/CMPUT301F24breeze0/breeze0-events/wiki/Meeting-Record)
