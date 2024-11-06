@@ -24,7 +24,7 @@
 
 **2024/10/21 Online**
 - part3 work assigned and start
-- OverallDBController created
+- Yuhui,OverallDBController created
 - Yuhui Willian, Organizer
 - Zilin Qingyun, Entrant
 - Shengkun Jiafeng, Admin
