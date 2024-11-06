@@ -15,4 +15,4 @@
 
 ## Project Part 3 Deliverables
 * [Meeting Records](https://github.com/CMPUT301F24breeze0/breeze0-events/wiki/Meeting-Record)
-* [Object‐Oriented Design](https://github.com/CMPUT301F24breeze0/breeze0-events/wiki/Object%E2%80%90Oriented-Design)(https://github.com/CMPUT301F24breeze0/breeze0-events/wiki/Object%E2%80%90Oriented-Design)
+* [Object‐Oriented Design](https://github.com/CMPUT301F24breeze0/breeze0-events/wiki/Object%E2%80%90Oriented-Design)
