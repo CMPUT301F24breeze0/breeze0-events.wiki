@@ -43,4 +43,24 @@
 **2024/11/3 Online**
 - part3 Half-way checkpoint functionality code complete
 
+**2024/11/13 Online**
+- part4 progress review
+- Status changes for entrants with organizer-side interaction.
+- Geolocation update.
 
+**2024/11/16 Online**
+- part4 progress review
+- UI button and text update
+
+**2024/11/20 Lab**
+- part3 demo
+- part4 progress review
+- Tracking on testcases and backlogs
+
+**2024/11/27 Lab**
+- part4 progress review
+- Check project with TA
+
+**2024/12/1 Camron Lib**
+- part4 final check
+- Pre-demo, Fix bugs, generate javadoc, OOP analysis update
