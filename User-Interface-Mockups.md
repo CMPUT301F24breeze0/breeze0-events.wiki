@@ -1,11 +1,12 @@
 ## **
-![Story Board Screen Descriptions OverallLogin](https://github.com/user-attachments/assets/6bb865fb-d5c0-4e3c-af7b-12386099d4e2)
 Story Board Use Case Flows**
-![Story Board Screen Descriptions Entrant](https://github.com/user-attachments/assets/a63fc57b-6e08-4718-8961-84a503ac8f38)
+![Story Board Screen Descriptions Overall UI](https://github.com/user-attachments/assets/54925fff-066d-4f1b-baf3-5a5c449892c0)
+![Story Board Screen Descriptions Entrant UI](https://github.com/user-attachments/assets/1f5a2892-4748-4df0-a7a4-45344a902168)
 ![Story Board Screen Descriptions Organizer](https://github.com/user-attachments/assets/691c0a96-53ef-44b1-b2b5-300c948b590e)
 ![Story Board Screen Descriptions Admin](https://github.com/stanqiu111/images/blob/main/admin.png)
 
+
 ## **User Interface Mockups**
-![Story Board Screen Descriptions 6](https://github.com/user-attachments/assets/de7453e8-5e07-454f-bd93-465b4b49b801)
-![Story Board Screen Descriptions 7](https://github.com/user-attachments/assets/2f311644-5f92-4f82-b5fd-36b9c3a14c24)
+![Story Board Screen Descriptions Overall Mockup](https://github.com/user-attachments/assets/7ad93c7b-3be6-4159-a573-842eda7032ba)
+![Story Board Screen Descriptions Entrant mockup](https://github.com/user-attachments/assets/59d6863d-38fb-4d1b-8317-c00b8c1fe9fc)
 ![Story Board Screen Descriptions 8](https://github.com/stanqiu111/images/blob/main/mockups.png)
